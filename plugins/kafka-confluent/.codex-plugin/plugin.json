@@ -1,0 +1,24 @@
+{
+  "name": "kafka-confluent",
+  "version": "1.0.0-ccc0073520408",
+  "description": "Confluent\u0027s skills for Kafka clients in Java and Python, Kafka Streams, Schema Registry, Flink SQL on Confluent Cloud and tuning advice.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "kafka",
+    "confluent",
+    "flink",
+    "schema-registry",
+    "kafka-streams"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kafka and Confluent",
+    "shortDescription": "Confluent\u0027s skills for Kafka clients in Java and Python, Kafka Streams, Schem...",
+    "longDescription": "Confluent\u0027s skills for Kafka clients in Java and Python, Kafka Streams, Schema Registry, Flink SQL on Confluent Cloud and tuning advice.",
+    "developerName": "PlaybookRun",
+    "category": "Data"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "posthog-analytics",
+  "version": "1.0.0-c7816f93d6961",
+  "description": "PostHog\u0027s skills for adding analytics to Next.js, React and Python apps, feature flags, error tracking, LLM analytics and HogQL queries.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "posthog",
+    "analytics",
+    "feature-flags",
+    "error-tracking",
+    "llm-analytics"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PostHog product analytics",
+    "shortDescription": "PostHog\u0027s skills for adding analytics to Next.js, React and Python apps, feat...",
+    "longDescription": "PostHog\u0027s skills for adding analytics to Next.js, React and Python apps, feature flags, error tracking, LLM analytics and HogQL queries.",
+    "developerName": "PlaybookRun",
+    "category": "Operations"
+  }
+}

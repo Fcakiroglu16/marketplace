@@ -1,0 +1,24 @@
+{
+  "name": "bigquery",
+  "version": "1.0.0-c4cddc247d762",
+  "description": "Google Cloud\u0027s skills for BigQuery: query optimization and troubleshooting, observability, BigQuery ML and AI, BigFrames, Dataform and data loss prevention.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "bigquery",
+    "sql",
+    "dataform",
+    "bigframes",
+    "gcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "BigQuery",
+    "shortDescription": "Google Cloud\u0027s skills for BigQuery: query optimization and troubleshooting, o...",
+    "longDescription": "Google Cloud\u0027s skills for BigQuery: query optimization and troubleshooting, observability, BigQuery ML and AI, BigFrames, Dataform and data loss prevention.",
+    "developerName": "PlaybookRun",
+    "category": "Data"
+  }
+}

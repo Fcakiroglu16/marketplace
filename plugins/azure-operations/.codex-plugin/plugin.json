@@ -1,0 +1,24 @@
+{
+  "name": "azure-operations",
+  "version": "1.0.0-cf1df2ec8e448",
+  "description": "Microsoft\u0027s skills for running Azure: diagnose production issues, audit compliance and reliability, check quotas, analyse and cut cost, and troubleshoot AKS.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "azure",
+    "aks",
+    "cost",
+    "compliance",
+    "reliability"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Azure operations and cost",
+    "shortDescription": "Microsoft\u0027s skills for running Azure: diagnose production issues, audit compl...",
+    "longDescription": "Microsoft\u0027s skills for running Azure: diagnose production issues, audit compliance and reliability, check quotas, analyse and cut cost, and troubleshoot AKS.",
+    "developerName": "PlaybookRun",
+    "category": "Cloud"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "k6-load-testing",
   "displayName": "k6 load testing",
-  "version": "1.0.0-cb85b14a13c43",
+  "version": "1.0.0-c092cb255244f",
   "description": "Grafana\u0027s official k6 skills: write load and browser tests for a website or API and keep test scripts maintainable.",
   "author": {
     "name": "PlaybookRun"

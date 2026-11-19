@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "shopify-dev": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@shopify/dev-mcp@1.19.0"
+      ],
+      "env": {
+        "DO_NOT_TRACK": "1",
+        "OPT_OUT_INSTRUMENTATION": "true"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tanstack",
+  "version": "1.0.0-c9dda8fb47ae7",
+  "description": "TanStack\u0027s own skills: type-safe routing, data loading and search params, TanStack Start server functions and middleware, Table v9 and TanStack DB.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/tanstack",
+  "keywords": [
+    "tanstack",
+    "router",
+    "start",
+    "table",
+    "typescript"
+  ]
+}

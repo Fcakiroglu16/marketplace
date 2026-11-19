@@ -1,6 +1,6 @@
 {
   "name": "event-driven-architecture",
-  "version": "1.0.0-cad50c8a96cd4",
+  "version": "1.0.0-c42aebd9ee48a",
   "description": "Event sourcing, projections, sagas and microservice boundaries for distributed systems.",
   "author": {
     "name": "PlaybookRun"

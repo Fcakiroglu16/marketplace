@@ -1,0 +1,23 @@
+{
+  "name": "opentelemetry-instrumentation",
+  "version": "1.0.0-ca7a0f5d30b75",
+  "description": "Instrument apps with OpenTelemetry in .NET, Node.js, Python, Java and Go, configure the Collector, write OTTL and follow semantic conventions.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "opentelemetry",
+    "otel",
+    "collector",
+    "tracing",
+    "semantic-conventions"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenTelemetry instrumentation",
+    "shortDescription": "Instrument apps with OpenTelemetry in .NET, Node.js, Python, Java and Go, con...",
+    "longDescription": "Instrument apps with OpenTelemetry in .NET, Node.js, Python, Java and Go, configure the Collector, write OTTL and follow semantic conventions.",
+    "developerName": "PlaybookRun",
+    "category": "Operations"
+  }
+}

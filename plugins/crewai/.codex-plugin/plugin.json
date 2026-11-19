@@ -1,0 +1,24 @@
+{
+  "name": "crewai",
+  "version": "1.0.0-c7cfdeb2512f7",
+  "description": "CrewAI\u0027s skills for multi-agent Python apps: design agents and tasks, build flows, connect tools and MCP servers, and test a crew offline.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "crewai",
+    "python",
+    "multi-agent",
+    "flows",
+    "agents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CrewAI agents",
+    "shortDescription": "CrewAI\u0027s skills for multi-agent Python apps: design agents and tasks, build f...",
+    "longDescription": "CrewAI\u0027s skills for multi-agent Python apps: design agents and tasks, build flows, connect tools and MCP servers, and test a crew offline.",
+    "developerName": "PlaybookRun",
+    "category": "AI"
+  }
+}

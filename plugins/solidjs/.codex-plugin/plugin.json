@@ -1,0 +1,23 @@
+{
+  "name": "solidjs",
+  "version": "1.0.0-c085b9ad9be10",
+  "description": "Solid\u0027s skills for Solid 2 reactivity diagnostics, server components and agent checks, plus Solid Router and SolidStart from TanStack.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "solid",
+    "signals",
+    "ssr",
+    "server-components",
+    "typescript"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SolidJS 2",
+    "shortDescription": "Solid\u0027s skills for Solid 2 reactivity diagnostics, server components and agen...",
+    "longDescription": "Solid\u0027s skills for Solid 2 reactivity diagnostics, server components and agent checks, plus Solid Router and SolidStart from TanStack.",
+    "developerName": "PlaybookRun",
+    "category": "Frontend"
+  }
+}

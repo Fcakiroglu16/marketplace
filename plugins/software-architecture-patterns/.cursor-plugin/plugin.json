@@ -1,7 +1,7 @@
 {
   "name": "software-architecture-patterns",
   "displayName": "Software architecture patterns",
-  "version": "1.0.0-ccb69befa4821",
+  "version": "1.0.0-cf1c252eaa20e",
   "description": "Clean, onion and hexagonal (ports and adapters) architecture, DDD, CQRS and architecture decision records for any language.",
   "author": {
     "name": "PlaybookRun"

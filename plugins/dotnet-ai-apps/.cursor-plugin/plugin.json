@@ -1,7 +1,7 @@
 {
   "name": "dotnet-ai-apps",
   "displayName": ".NET AI apps",
-  "version": "1.0.0-c178a0aaa019e",
+  "version": "1.0.0-c92cfe93fe655",
   "description": "Pick the right .NET AI stack (Microsoft.Extensions.AI, Agent Framework, MCP, RAG) with the official skill and current Learn docs.",
   "author": {
     "name": "PlaybookRun"

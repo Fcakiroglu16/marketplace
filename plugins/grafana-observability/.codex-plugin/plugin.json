@@ -1,6 +1,6 @@
 {
   "name": "grafana-observability",
-  "version": "1.0.0-c25dce06f8be8",
+  "version": "1.0.0-c42af21223150",
   "description": "Grafana\u0027s official skills for PromQL, LogQL and OpenTelemetry, plus blameless postmortems, with the Grafana MCP server in read-only mode.",
   "author": {
     "name": "PlaybookRun"

@@ -723,6 +723,462 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Architecture"
+    },
+    {
+      "name": "build-with-claude",
+      "source": {
+        "source": "local",
+        "path": "./plugins/build-with-claude"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "openai-api",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openai-api"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "langchain-langgraph",
+      "source": {
+        "source": "local",
+        "path": "./plugins/langchain-langgraph"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "gemini-api",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gemini-api"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "google-adk-agents",
+      "source": {
+        "source": "local",
+        "path": "./plugins/google-adk-agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "huggingface",
+      "source": {
+        "source": "local",
+        "path": "./plugins/huggingface"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "pydantic-ai-logfire",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pydantic-ai-logfire"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "typescript-ai-agents",
+      "source": {
+        "source": "local",
+        "path": "./plugins/typescript-ai-agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "qdrant",
+      "source": {
+        "source": "local",
+        "path": "./plugins/qdrant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Database"
+    },
+    {
+      "name": "crewai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/crewai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "AI"
+    },
+    {
+      "name": "stripe-payments",
+      "source": {
+        "source": "local",
+        "path": "./plugins/stripe-payments"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "firebase",
+      "source": {
+        "source": "local",
+        "path": "./plugins/firebase"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Cloud"
+    },
+    {
+      "name": "posthog-analytics",
+      "source": {
+        "source": "local",
+        "path": "./plugins/posthog-analytics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Operations"
+    },
+    {
+      "name": "datadog-observability",
+      "source": {
+        "source": "local",
+        "path": "./plugins/datadog-observability"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Operations"
+    },
+    {
+      "name": "twilio-messaging",
+      "source": {
+        "source": "local",
+        "path": "./plugins/twilio-messaging"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "resend-email",
+      "source": {
+        "source": "local",
+        "path": "./plugins/resend-email"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "netlify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/netlify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Cloud"
+    },
+    {
+      "name": "render-cloud",
+      "source": {
+        "source": "local",
+        "path": "./plugins/render-cloud"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Cloud"
+    },
+    {
+      "name": "sanity-cms",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sanity-cms"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Frontend"
+    },
+    {
+      "name": "algolia-search",
+      "source": {
+        "source": "local",
+        "path": "./plugins/algolia-search"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "opentelemetry-instrumentation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/opentelemetry-instrumentation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Operations"
+    },
+    {
+      "name": "kafka-confluent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kafka-confluent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
+      "name": "apache-airflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/apache-airflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
+      "name": "duckdb",
+      "source": {
+        "source": "local",
+        "path": "./plugins/duckdb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Database"
+    },
+    {
+      "name": "kubernetes-gitops",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kubernetes-gitops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "DevOps"
+    },
+    {
+      "name": "azure-operations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/azure-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Cloud"
+    },
+    {
+      "name": "threat-modeling",
+      "source": {
+        "source": "local",
+        "path": "./plugins/threat-modeling"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    },
+    {
+      "name": "web-quality",
+      "source": {
+        "source": "local",
+        "path": "./plugins/web-quality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Frontend"
+    },
+    {
+      "name": "bigquery",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bigquery"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
+      "name": "laravel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/laravel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "tanstack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tanstack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Frontend"
+    },
+    {
+      "name": "solidjs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/solidjs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Frontend"
+    },
+    {
+      "name": "elixir-phoenix",
+      "source": {
+        "source": "local",
+        "path": "./plugins/elixir-phoenix"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "ruby-on-rails",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ruby-on-rails"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "django",
+      "source": {
+        "source": "local",
+        "path": "./plugins/django"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Backend"
+    },
+    {
+      "name": "astro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/astro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Frontend"
+    },
+    {
+      "name": "godot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/godot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Language"
+    },
+    {
+      "name": "shopify-hydrogen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shopify-hydrogen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Frontend"
     }
   ]
 }

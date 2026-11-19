@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "flux-operator": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "-v",
+        "${HOME}/.kube:/root/.kube:ro",
+        "-e",
+        "KUBECONFIG=/root/.kube/config",
+        "ghcr.io/controlplaneio-fluxcd/flux-operator-mcp:v0.62.1",
+        "serve",
+        "--read-only"
+      ]
+    }
+  }
+}

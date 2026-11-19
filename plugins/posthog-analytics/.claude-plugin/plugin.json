@@ -1,0 +1,16 @@
+{
+  "name": "posthog-analytics",
+  "version": "1.0.0-c7816f93d6961",
+  "description": "PostHog\u0027s skills for adding analytics to Next.js, React and Python apps, feature flags, error tracking, LLM analytics and HogQL queries.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/posthog-analytics",
+  "keywords": [
+    "posthog",
+    "analytics",
+    "feature-flags",
+    "error-tracking",
+    "llm-analytics"
+  ]
+}

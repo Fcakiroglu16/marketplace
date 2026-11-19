@@ -1,0 +1,24 @@
+{
+  "name": "pydantic-ai-logfire",
+  "version": "1.0.0-ca6b0155378dc",
+  "description": "Pydantic\u0027s skills for type-safe Python agents with Pydantic AI, and for tracing, evaluating and querying them with Logfire.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "pydantic-ai",
+    "python",
+    "agents",
+    "logfire",
+    "observability"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Pydantic AI and Logfire",
+    "shortDescription": "Pydantic\u0027s skills for type-safe Python agents with Pydantic AI, and for traci...",
+    "longDescription": "Pydantic\u0027s skills for type-safe Python agents with Pydantic AI, and for tracing, evaluating and querying them with Logfire.",
+    "developerName": "PlaybookRun",
+    "category": "AI"
+  }
+}

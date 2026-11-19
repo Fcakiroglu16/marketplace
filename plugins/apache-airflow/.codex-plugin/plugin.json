@@ -1,0 +1,24 @@
+{
+  "name": "apache-airflow",
+  "version": "1.0.0-c8d962efed6e7",
+  "description": "Astronomer\u0027s skills for Airflow: write, test and debug DAGs, migrate from Airflow 2 to 3 and deploy. The af CLI\u0027s telemetry is off with AF_TELEMETRY_DISABLED=1.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "airflow",
+    "dags",
+    "orchestration",
+    "astronomer",
+    "data-pipelines"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Apache Airflow",
+    "shortDescription": "Astronomer\u0027s skills for Airflow: write, test and debug DAGs, migrate from Air...",
+    "longDescription": "Astronomer\u0027s skills for Airflow: write, test and debug DAGs, migrate from Airflow 2 to 3 and deploy. The af CLI\u0027s telemetry is off with AF_TELEMETRY_DISABLED=1.",
+    "developerName": "PlaybookRun",
+    "category": "Data"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "elasticsearch",
-  "version": "1.0.0-c42bba4938795",
+  "version": "1.0.0-ce1d7b6558bc8",
   "description": "Elastic\u0027s official skills for ES|QL, mapping and index design, slow-query profiling, relevance tuning and read-only cluster health checks.",
   "author": {
     "name": "PlaybookRun"

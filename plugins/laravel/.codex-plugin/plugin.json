@@ -1,0 +1,23 @@
+{
+  "name": "laravel",
+  "version": "1.0.0-ca308b5573f31",
+  "description": "Spatie\u0027s skills for Laravel: roles and permissions, filtered API endpoints with Query Builder, Media Library, Spatie coding standards and app security.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "php",
+    "laravel",
+    "spatie",
+    "permissions",
+    "media-library"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Laravel with Spatie packages",
+    "shortDescription": "Spatie\u0027s skills for Laravel: roles and permissions, filtered API endpoints wi...",
+    "longDescription": "Spatie\u0027s skills for Laravel: roles and permissions, filtered API endpoints with Query Builder, Media Library, Spatie coding standards and app security.",
+    "developerName": "PlaybookRun",
+    "category": "Backend"
+  }
+}

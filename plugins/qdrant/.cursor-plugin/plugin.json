@@ -1,0 +1,18 @@
+{
+  "name": "qdrant",
+  "displayName": "Qdrant vector search",
+  "version": "1.0.0-c7c0cc96cdfac",
+  "description": "Qdrant\u0027s skills for vector search in production: client SDKs, search quality, sizing, scaling, multitenancy, monitoring and upgrades.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/qdrant",
+  "keywords": [
+    "qdrant",
+    "vector-search",
+    "rag",
+    "embeddings",
+    "multitenancy"
+  ],
+  "category": "database"
+}

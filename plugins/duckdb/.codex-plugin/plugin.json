@@ -1,0 +1,24 @@
+{
+  "name": "duckdb",
+  "version": "1.0.0-ca334c82ad564",
+  "description": "DuckDB\u0027s skills for SQL over local and S3 files: query, preview and convert CSV, Parquet, JSON and Excel, attach databases, spatial queries and docs search.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "duckdb",
+    "sql",
+    "parquet",
+    "csv",
+    "analytics"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DuckDB local analytics",
+    "shortDescription": "DuckDB\u0027s skills for SQL over local and S3 files: query, preview and convert C...",
+    "longDescription": "DuckDB\u0027s skills for SQL over local and S3 files: query, preview and convert CSV, Parquet, JSON and Excel, attach databases, spatial queries and docs search.",
+    "developerName": "PlaybookRun",
+    "category": "Database"
+  }
+}

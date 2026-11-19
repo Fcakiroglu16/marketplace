@@ -1,0 +1,18 @@
+{
+  "name": "kubernetes-gitops",
+  "displayName": "Kubernetes and GitOps",
+  "version": "1.0.0-c94f266323bd0",
+  "description": "Safe Kubernetes manifests, Flux GitOps repositories you can audit, read-only cluster debugging with the Flux MCP server, and Helmfile releases.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/kubernetes-gitops",
+  "keywords": [
+    "kubernetes",
+    "flux",
+    "gitops",
+    "helm",
+    "helmfile"
+  ],
+  "category": "devops"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "huggingface",
+  "displayName": "Hugging Face models and datasets",
+  "version": "1.0.0-ce880bb272ffd",
+  "description": "Hugging Face\u0027s skills for the Hub: Gradio apps and Spaces, local GGUF models, papers, Transformers.js and TRL training code.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/huggingface",
+  "keywords": [
+    "huggingface",
+    "transformers",
+    "datasets",
+    "gradio",
+    "gguf"
+  ],
+  "category": "ai"
+}

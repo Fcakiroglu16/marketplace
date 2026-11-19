@@ -1,7 +1,7 @@
 {
   "name": "swift-ios",
   "displayName": "Swift and SwiftUI",
-  "version": "1.0.0-cd702d267da89",
+  "version": "1.0.0-c5f119d2a4525",
   "description": "Paul Hudson\u0027s SwiftUI, SwiftData, Swift Testing and Swift Concurrency skills, plus MobileBuildMCP to build, run, test and debug on simulators.",
   "author": {
     "name": "PlaybookRun"

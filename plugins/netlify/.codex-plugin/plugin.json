@@ -1,0 +1,24 @@
+{
+  "name": "netlify",
+  "version": "1.0.0-cda800a37b214",
+  "description": "Netlify\u0027s skills for functions and edge functions, netlify.toml, framework adapters, Blobs, CDN caching, identity and forms.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "netlify",
+    "serverless",
+    "edge-functions",
+    "deploy",
+    "cdn"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Netlify",
+    "shortDescription": "Netlify\u0027s skills for functions and edge functions, netlify.toml, framework ad...",
+    "longDescription": "Netlify\u0027s skills for functions and edge functions, netlify.toml, framework adapters, Blobs, CDN caching, identity and forms.",
+    "developerName": "PlaybookRun",
+    "category": "Cloud"
+  }
+}

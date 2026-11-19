@@ -1,0 +1,24 @@
+{
+  "name": "datadog-observability",
+  "version": "1.0.0-ce3f0acef2951",
+  "description": "Datadog Labs\u0027 experimental skills for log search, monitors as code, browser RUM, the Continuous Profiler, docs lookup and the pup CLI.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "datadog",
+    "logs",
+    "monitors",
+    "rum",
+    "profiling"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Datadog observability",
+    "shortDescription": "Datadog Labs\u0027 experimental skills for log search, monitors as code, browser R...",
+    "longDescription": "Datadog Labs\u0027 experimental skills for log search, monitors as code, browser RUM, the Continuous Profiler, docs lookup and the pup CLI.",
+    "developerName": "PlaybookRun",
+    "category": "Operations"
+  }
+}

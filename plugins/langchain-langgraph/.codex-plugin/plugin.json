@@ -1,0 +1,24 @@
+{
+  "name": "langchain-langgraph",
+  "version": "1.0.0-c35742fac3b17",
+  "description": "LangChain\u0027s own skills for building Deep Agents and LangGraph agents, tracing and monitoring them in LangSmith, and writing evals.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "langchain",
+    "langgraph",
+    "deep-agents",
+    "langsmith",
+    "evals"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LangChain, LangGraph and LangSmith",
+    "shortDescription": "LangChain\u0027s own skills for building Deep Agents and LangGraph agents, tracing...",
+    "longDescription": "LangChain\u0027s own skills for building Deep Agents and LangGraph agents, tracing and monitoring them in LangSmith, and writing evals.",
+    "developerName": "PlaybookRun",
+    "category": "AI"
+  }
+}

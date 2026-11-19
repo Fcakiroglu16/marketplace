@@ -1,7 +1,7 @@
 {
   "name": "docker-containers",
   "displayName": "Docker and containers",
-  "version": "1.0.0-c9f56403526ec",
+  "version": "1.0.0-c4bb345e72ab4",
   "description": "Docker\u0027s official skills to containerize a project, write lean multi-stage Dockerfiles and Compose stacks, and confirm before any destructive Docker command, with the Docker docs MCP.",
   "author": {
     "name": "PlaybookRun"

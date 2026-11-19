@@ -1,0 +1,23 @@
+{
+  "name": "threat-modeling",
+  "version": "1.0.0-c61a32f8285e7",
+  "description": "Threat models grounded in your repository, a SECURITY_MODEL.md, ownership and bus factor of sensitive code, and secrets leaking through serialization.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "threat-modeling",
+    "security",
+    "trust-boundaries",
+    "secrets",
+    "security-model"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Threat modeling",
+    "shortDescription": "Threat models grounded in your repository, a SECURITY_MODEL.md, ownership and...",
+    "longDescription": "Threat models grounded in your repository, a SECURITY_MODEL.md, ownership and bus factor of sensitive code, and secrets leaking through serialization.",
+    "developerName": "PlaybookRun",
+    "category": "Security"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "mysql-planetscale",
   "displayName": "MySQL and Vitess",
-  "version": "1.0.0-c0913ded8b80c",
+  "version": "1.0.0-c5facea5104f0",
   "description": "PlanetScale\u0027s skills for MySQL schema design, indexing and query tuning, and for Vitess sharding, keyspaces and online schema changes.",
   "author": {
     "name": "PlaybookRun"

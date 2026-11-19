@@ -1,0 +1,24 @@
+{
+  "name": "typescript-ai-agents",
+  "version": "1.0.0-c1825bcdea07e",
+  "description": "TypeScript AI apps with the Vercel AI SDK (text, streaming, tools, agents, the v6 to v7 upgrade) and Mastra agents, workflows and memory.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "ai-sdk",
+    "vercel",
+    "mastra",
+    "typescript",
+    "agents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AI SDK and Mastra agents",
+    "shortDescription": "TypeScript AI apps with the Vercel AI SDK (text, streaming, tools, agents, th...",
+    "longDescription": "TypeScript AI apps with the Vercel AI SDK (text, streaming, tools, agents, the v6 to v7 upgrade) and Mastra agents, workflows and memory.",
+    "developerName": "PlaybookRun",
+    "category": "AI"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "godot",
+  "version": "1.0.0-cad96946385e4",
+  "description": "Godot 4 game development: GDScript patterns, scene organization, state machines, save and load, debugging, testing, optimization and code review.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "godot",
+    "gdscript",
+    "gamedev",
+    "game-architecture",
+    "testing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Godot 4 game development",
+    "shortDescription": "Godot 4 game development: GDScript patterns, scene organization, state machin...",
+    "longDescription": "Godot 4 game development: GDScript patterns, scene organization, state machines, save and load, debugging, testing, optimization and code review.",
+    "developerName": "PlaybookRun",
+    "category": "Language"
+  }
+}

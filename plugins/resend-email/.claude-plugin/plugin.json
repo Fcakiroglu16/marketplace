@@ -1,0 +1,16 @@
+{
+  "name": "resend-email",
+  "version": "1.0.0-c78470e60ada3",
+  "description": "Resend\u0027s skills for transactional email: the Resend API and webhooks, React Email templates, and SPF, DKIM, DMARC and deliverability.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/resend-email",
+  "keywords": [
+    "resend",
+    "email",
+    "react-email",
+    "deliverability",
+    "webhooks"
+  ]
+}

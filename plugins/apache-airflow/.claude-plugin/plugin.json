@@ -1,0 +1,16 @@
+{
+  "name": "apache-airflow",
+  "version": "1.0.0-c8d962efed6e7",
+  "description": "Astronomer\u0027s skills for Airflow: write, test and debug DAGs, migrate from Airflow 2 to 3 and deploy. The af CLI\u0027s telemetry is off with AF_TELEMETRY_DISABLED=1.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/apache-airflow",
+  "keywords": [
+    "airflow",
+    "dags",
+    "orchestration",
+    "astronomer",
+    "data-pipelines"
+  ]
+}

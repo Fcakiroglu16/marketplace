@@ -1,0 +1,18 @@
+{
+  "name": "web-quality",
+  "displayName": "Web quality and accessibility",
+  "version": "1.0.0-ca5e95b1684e8",
+  "description": "Audit and fix a website for WCAG 2.2 accessibility, Core Web Vitals (LCP, INP, CLS), loading performance and web best practices.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/web-quality",
+  "keywords": [
+    "accessibility",
+    "wcag",
+    "core-web-vitals",
+    "performance",
+    "lighthouse"
+  ],
+  "category": "frontend"
+}

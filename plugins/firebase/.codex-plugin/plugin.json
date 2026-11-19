@@ -1,0 +1,24 @@
+{
+  "name": "firebase",
+  "version": "1.0.0-c4d1176dbfc93",
+  "description": "Firebase\u0027s skills for Auth, Firestore data and indexes, security rules you can audit, App Hosting, Hosting and Data Connect.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "firebase",
+    "firestore",
+    "auth",
+    "security-rules",
+    "app-hosting"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Firebase",
+    "shortDescription": "Firebase\u0027s skills for Auth, Firestore data and indexes, security rules you ca...",
+    "longDescription": "Firebase\u0027s skills for Auth, Firestore data and indexes, security rules you can audit, App Hosting, Hosting and Data Connect.",
+    "developerName": "PlaybookRun",
+    "category": "Cloud"
+  }
+}

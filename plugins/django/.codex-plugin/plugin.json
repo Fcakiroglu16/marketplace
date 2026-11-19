@@ -1,0 +1,24 @@
+{
+  "name": "django",
+  "version": "1.0.0-cd42d74c33fe9",
+  "description": "Will Vincent\u0027s Django 6 skill: models and the ORM, views, forms, Django REST Framework, async, deployment and security settings.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "python",
+    "django",
+    "drf",
+    "orm",
+    "security"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Django",
+    "shortDescription": "Will Vincent\u0027s Django 6 skill: models and the ORM, views, forms, Django REST ...",
+    "longDescription": "Will Vincent\u0027s Django 6 skill: models and the ORM, views, forms, Django REST Framework, async, deployment and security settings.",
+    "developerName": "PlaybookRun",
+    "category": "Backend"
+  }
+}

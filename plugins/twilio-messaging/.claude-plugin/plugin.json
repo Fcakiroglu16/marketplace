@@ -1,0 +1,16 @@
+{
+  "name": "twilio-messaging",
+  "version": "1.0.0-cfab4af72af85",
+  "description": "Twilio\u0027s skills for SMS, WhatsApp and RCS, inbound webhooks, Verify OTP, TwiML voice, request signing, debugging and SendGrid email.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/twilio-messaging",
+  "keywords": [
+    "twilio",
+    "sms",
+    "whatsapp",
+    "verify",
+    "sendgrid"
+  ]
+}

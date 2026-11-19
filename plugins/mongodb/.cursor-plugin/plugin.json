@@ -1,7 +1,7 @@
 {
   "name": "mongodb",
   "displayName": "MongoDB",
-  "version": "1.0.0-c81d1b632f165",
+  "version": "1.0.0-c9b776584f302",
   "description": "MongoDB\u0027s official skills for schema design, query and index tuning, connection pools and read-only natural-language queries, with the MongoDB MCP server in read-only mode.",
   "author": {
     "name": "PlaybookRun"

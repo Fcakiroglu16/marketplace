@@ -1,0 +1,24 @@
+{
+  "name": "qdrant",
+  "version": "1.0.0-c7c0cc96cdfac",
+  "description": "Qdrant\u0027s skills for vector search in production: client SDKs, search quality, sizing, scaling, multitenancy, monitoring and upgrades.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "qdrant",
+    "vector-search",
+    "rag",
+    "embeddings",
+    "multitenancy"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Qdrant vector search",
+    "shortDescription": "Qdrant\u0027s skills for vector search in production: client SDKs, search quality,...",
+    "longDescription": "Qdrant\u0027s skills for vector search in production: client SDKs, search quality, sizing, scaling, multitenancy, monitoring and upgrades.",
+    "developerName": "PlaybookRun",
+    "category": "Database"
+  }
+}

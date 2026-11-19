@@ -1,7 +1,7 @@
 {
   "name": "dotnet-testing",
   "displayName": ".NET testing",
-  "version": "1.0.0-cdef715ffe3d3",
+  "version": "1.0.0-c26894e0ea96b",
   "description": "Official .NET skills to run, write and improve tests: filters, MSTest, coverage, gap analysis, test smells and testability.",
   "author": {
     "name": "PlaybookRun"

@@ -1,0 +1,16 @@
+{
+  "name": "datadog-observability",
+  "version": "1.0.0-ce3f0acef2951",
+  "description": "Datadog Labs\u0027 experimental skills for log search, monitors as code, browser RUM, the Continuous Profiler, docs lookup and the pup CLI.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/datadog-observability",
+  "keywords": [
+    "datadog",
+    "logs",
+    "monitors",
+    "rum",
+    "profiling"
+  ]
+}

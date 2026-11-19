@@ -1,0 +1,23 @@
+{
+  "name": "elixir-phoenix",
+  "version": "1.0.0-c0b79c5776326",
+  "description": "Idiomatic Elixir, OTP supervision, Ecto, Phoenix contexts and LiveView, Oban jobs, ExUnit testing and Phoenix security hardening.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "elixir",
+    "phoenix",
+    "liveview",
+    "ecto",
+    "otp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Elixir and Phoenix",
+    "shortDescription": "Idiomatic Elixir, OTP supervision, Ecto, Phoenix contexts and LiveView, Oban ...",
+    "longDescription": "Idiomatic Elixir, OTP supervision, Ecto, Phoenix contexts and LiveView, Oban jobs, ExUnit testing and Phoenix security hardening.",
+    "developerName": "PlaybookRun",
+    "category": "Backend"
+  }
+}

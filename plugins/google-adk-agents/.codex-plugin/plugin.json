@@ -1,0 +1,23 @@
+{
+  "name": "google-adk-agents",
+  "version": "1.0.0-c2925cc743b96",
+  "description": "Google\u0027s agents-cli skills for the Agent Development Kit: scaffold a project, write agents and tools, run evals, add tracing and deploy with approval.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "google-adk",
+    "agents",
+    "gemini",
+    "evals",
+    "google-cloud"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Google ADK agents",
+    "shortDescription": "Google\u0027s agents-cli skills for the Agent Development Kit: scaffold a project,...",
+    "longDescription": "Google\u0027s agents-cli skills for the Agent Development Kit: scaffold a project, write agents and tools, run evals, add tracing and deploy with approval.",
+    "developerName": "PlaybookRun",
+    "category": "AI"
+  }
+}

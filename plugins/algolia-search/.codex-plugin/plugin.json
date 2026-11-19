@@ -1,0 +1,24 @@
+{
+  "name": "algolia-search",
+  "version": "1.0.0-ccfe1de8834ee",
+  "description": "Algolia\u0027s skills for search: record and index design, relevance settings, InstantSearch UI and click and conversion events.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "algolia",
+    "search",
+    "instantsearch",
+    "indexing",
+    "relevance"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Algolia search",
+    "shortDescription": "Algolia\u0027s skills for search: record and index design, relevance settings, Ins...",
+    "longDescription": "Algolia\u0027s skills for search: record and index design, relevance settings, InstantSearch UI and click and conversion events.",
+    "developerName": "PlaybookRun",
+    "category": "Backend"
+  }
+}

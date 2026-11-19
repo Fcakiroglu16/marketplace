@@ -1,0 +1,18 @@
+{
+  "name": "shopify-hydrogen",
+  "displayName": "Shopify Hydrogen storefronts",
+  "version": "1.0.0-c2bec79ae13fe",
+  "description": "Shopify\u0027s skills for Hydrogen storefronts: routing, the Storefront API client, cart, variants, markets, customer accounts, search and Oxygen deploys.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/shopify-hydrogen",
+  "keywords": [
+    "shopify",
+    "hydrogen",
+    "storefront",
+    "oxygen",
+    "e-commerce"
+  ],
+  "category": "frontend"
+}

@@ -1,7 +1,7 @@
 {
   "name": "python-fastapi",
   "displayName": "Modern Python and FastAPI",
-  "version": "1.0.0-cc38fcbfffba7",
+  "version": "1.0.0-c335c7ff6008e",
   "description": "Astral\u0027s official uv, Ruff and ty skills, FastAPI\u0027s own skill shipped in the FastAPI repository and Pydantic\u0027s official skill.",
   "author": {
     "name": "PlaybookRun"

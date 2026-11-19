@@ -1,0 +1,24 @@
+{
+  "name": "huggingface",
+  "version": "1.0.0-ce880bb272ffd",
+  "description": "Hugging Face\u0027s skills for the Hub: Gradio apps and Spaces, local GGUF models, papers, Transformers.js and TRL training code.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "huggingface",
+    "transformers",
+    "datasets",
+    "gradio",
+    "gguf"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Hugging Face models and datasets",
+    "shortDescription": "Hugging Face\u0027s skills for the Hub: Gradio apps and Spaces, local GGUF models,...",
+    "longDescription": "Hugging Face\u0027s skills for the Hub: Gradio apps and Spaces, local GGUF models, papers, Transformers.js and TRL training code.",
+    "developerName": "PlaybookRun",
+    "category": "AI"
+  }
+}

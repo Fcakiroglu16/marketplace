@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "confluent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@confluentinc/mcp-confluent@1.6.1"
+      ],
+      "env": {
+        "BOOTSTRAP_SERVERS": "${BOOTSTRAP_SERVERS}",
+        "KAFKA_API_KEY": "${KAFKA_API_KEY}",
+        "KAFKA_API_SECRET": "${KAFKA_API_SECRET}",
+        "SCHEMA_REGISTRY_API_KEY": "${SCHEMA_REGISTRY_API_KEY}",
+        "SCHEMA_REGISTRY_API_SECRET": "${SCHEMA_REGISTRY_API_SECRET}",
+        "SCHEMA_REGISTRY_ENDPOINT": "${SCHEMA_REGISTRY_ENDPOINT}"
+      }
+    }
+  }
+}

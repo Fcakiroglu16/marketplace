@@ -1,7 +1,7 @@
 {
   "name": "aws-serverless",
   "displayName": "AWS serverless",
-  "version": "1.0.0-c10dee2c7979e",
+  "version": "1.0.0-ca4be93d58c81",
   "description": "AWS\u0027s own skills to design and build Lambda, API Gateway and Step Functions and to estimate cost before a deploy, with the AWS Knowledge, IaC, Pricing and Serverless MCP servers.",
   "author": {
     "name": "PlaybookRun"

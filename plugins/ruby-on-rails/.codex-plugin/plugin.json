@@ -1,0 +1,23 @@
+{
+  "name": "ruby-on-rails",
+  "version": "1.0.0-c190be41f9095",
+  "description": "Rails patterns from thoughtbot and others: N\u002B1 and presenters, testing, Hotwire, zero-downtime migrations, background jobs, authorization and security checks.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "ruby",
+    "rails",
+    "hotwire",
+    "activerecord",
+    "background-jobs"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ruby on Rails",
+    "shortDescription": "Rails patterns from thoughtbot and others: N\u002B1 and presenters, testing, Hotwi...",
+    "longDescription": "Rails patterns from thoughtbot and others: N\u002B1 and presenters, testing, Hotwire, zero-downtime migrations, background jobs, authorization and security checks.",
+    "developerName": "PlaybookRun",
+    "category": "Backend"
+  }
+}

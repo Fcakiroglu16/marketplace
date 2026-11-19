@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "airflow": {
+      "command": "uvx",
+      "args": [
+        "astro-airflow-mcp@0.9.1",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "AF_READ_ONLY": "true",
+        "AF_TELEMETRY_DISABLED": "1",
+        "AIRFLOW_API_URL": "${AIRFLOW_API_URL}",
+        "AIRFLOW_AUTH_TOKEN": "${AIRFLOW_AUTH_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "astro",
+  "version": "1.0.0-c96838c1d7af8",
+  "description": "Astro sites with accessible components, content collections, integrations, upgrades and the official Astro docs server.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/astro",
+  "keywords": [
+    "astro",
+    "content-collections",
+    "islands",
+    "ssg",
+    "accessibility"
+  ]
+}

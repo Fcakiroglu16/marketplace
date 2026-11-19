@@ -1,7 +1,7 @@
 {
   "name": "pulumi-iac",
   "displayName": "Pulumi infrastructure as code",
-  "version": "1.0.0-c4453241e865f",
+  "version": "1.0.0-c404eb0d01a15",
   "description": "Pulumi\u0027s official skills: best practices, debugging failed \u0060pulumi up\u0060 and preview runs, Pulumi ESC secrets and config, and migrating Terraform to Pulumi.",
   "author": {
     "name": "PlaybookRun"

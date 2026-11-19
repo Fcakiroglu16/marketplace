@@ -1,0 +1,18 @@
+{
+  "name": "openai-api",
+  "displayName": "OpenAI API and ChatGPT apps",
+  "version": "1.0.0-cc9792d2f8382",
+  "description": "OpenAI\u0027s skills for image generation, speech, transcription and ChatGPT apps built with the Apps SDK, plus the OpenAI docs server.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/openai-api",
+  "keywords": [
+    "openai",
+    "chatgpt-apps",
+    "image-generation",
+    "speech",
+    "transcription"
+  ],
+  "category": "ai"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crewai-docs": {
+      "type": "http",
+      "url": "https://docs.crewai.com/mcp"
+    }
+  }
+}

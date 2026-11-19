@@ -1,0 +1,16 @@
+{
+  "name": "build-with-claude",
+  "version": "1.0.0-c98df1b573fa5",
+  "description": "Anthropic\u0027s skills for building on Claude: the Claude API and SDKs in eight languages, MCP server design, and writing and evaluating your own skills.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/build-with-claude",
+  "keywords": [
+    "anthropic-sdk",
+    "claude-api",
+    "mcp",
+    "agents",
+    "skills"
+  ]
+}

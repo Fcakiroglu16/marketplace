@@ -1,6 +1,6 @@
 {
   "name": "terraform-iac",
-  "version": "1.0.0-cfff3438272d4",
+  "version": "1.0.0-c7f4c7ae038b3",
   "description": "HashiCorp\u0027s official skills to write, test and refactor Terraform in HashiCorp style, with live provider and module docs from the Terraform MCP server.",
   "author": {
     "name": "PlaybookRun"

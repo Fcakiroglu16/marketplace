@@ -20,7 +20,7 @@
         "official"
       ],
       "source": "plugins/dotnet-api-aspire",
-      "version": "1.0.0-c468303057871"
+      "version": "1.0.0-cc5c52542ac93"
     },
     {
       "name": "find-playbooks",
@@ -34,7 +34,7 @@
         "search"
       ],
       "source": "plugins/find-playbooks",
-      "version": "1.0.0-c5f4f50a1f76a"
+      "version": "1.0.0-c2fb4c26ebdae"
     },
     {
       "name": "blazor-web-apps",
@@ -47,7 +47,7 @@
         "official"
       ],
       "source": "plugins/blazor-web-apps",
-      "version": "1.0.0-c5281d919863a"
+      "version": "1.0.0-ca2b8a94b7c68"
     },
     {
       "name": "dotnet-testing",
@@ -62,7 +62,7 @@
         "official"
       ],
       "source": "plugins/dotnet-testing",
-      "version": "1.0.0-cdef715ffe3d3"
+      "version": "1.0.0-c26894e0ea96b"
     },
     {
       "name": "dotnet-test-migration",
@@ -78,7 +78,7 @@
         "official"
       ],
       "source": "plugins/dotnet-test-migration",
-      "version": "1.0.0-ce70c1b799bc0"
+      "version": "1.0.0-c7cff9382b6cd"
     },
     {
       "name": "dotnet-upgrade",
@@ -93,7 +93,7 @@
         "official"
       ],
       "source": "plugins/dotnet-upgrade",
-      "version": "1.0.0-caa48722cb7ed"
+      "version": "1.0.0-c2e45871b3b77"
     },
     {
       "name": "msbuild-build-performance",
@@ -107,7 +107,7 @@
         "official"
       ],
       "source": "plugins/msbuild-build-performance",
-      "version": "1.0.0-c5a7faa823e59"
+      "version": "1.0.0-cd88c7fd29f39"
     },
     {
       "name": "dotnet-performance-diagnostics",
@@ -122,7 +122,7 @@
         "official"
       ],
       "source": "plugins/dotnet-performance-diagnostics",
-      "version": "1.0.0-c3561e0444ba2"
+      "version": "1.0.0-c2699593a4bd0"
     },
     {
       "name": "dotnet-maui",
@@ -135,7 +135,7 @@
         "official"
       ],
       "source": "plugins/dotnet-maui",
-      "version": "1.0.0-c38412df3c85f"
+      "version": "1.0.0-c83fdb4b81913"
     },
     {
       "name": "dotnet-templates-nuget",
@@ -149,7 +149,7 @@
         "official"
       ],
       "source": "plugins/dotnet-templates-nuget",
-      "version": "1.0.0-cf5ce7613c070"
+      "version": "1.0.0-cba5d3d434b81"
     },
     {
       "name": "modern-csharp",
@@ -162,7 +162,7 @@
         "official"
       ],
       "source": "plugins/modern-csharp",
-      "version": "1.0.0-ccd82653020c0"
+      "version": "1.0.0-cd9ca8d55b987"
     },
     {
       "name": "dotnet-ai-apps",
@@ -176,7 +176,7 @@
         "official"
       ],
       "source": "plugins/dotnet-ai-apps",
-      "version": "1.0.0-c178a0aaa019e"
+      "version": "1.0.0-c92cfe93fe655"
     },
     {
       "name": "windows-forms",
@@ -189,7 +189,7 @@
         "official"
       ],
       "source": "plugins/windows-forms",
-      "version": "1.0.0-cce526bd10dea"
+      "version": "1.0.0-c4d5231632538"
     },
     {
       "name": "azure-for-dotnet",
@@ -202,7 +202,7 @@
         "official"
       ],
       "source": "plugins/azure-for-dotnet",
-      "version": "1.0.0-cbc9036f82f29"
+      "version": "1.0.0-caf4bc07c452c"
     },
     {
       "name": "angular-apps",
@@ -215,7 +215,7 @@
         "official"
       ],
       "source": "plugins/angular-apps",
-      "version": "1.0.0-c1cb39c8ccf43"
+      "version": "1.0.0-c03366771c6f5"
     },
     {
       "name": "react-apps",
@@ -228,7 +228,7 @@
         "official"
       ],
       "source": "plugins/react-apps",
-      "version": "1.0.0-c87840c08e945"
+      "version": "1.0.0-c74be0c55eea5"
     },
     {
       "name": "nextjs-on-vercel",
@@ -242,7 +242,7 @@
         "official"
       ],
       "source": "plugins/nextjs-on-vercel",
-      "version": "1.0.0-c500aa5b3b0a6"
+      "version": "1.0.0-cafa86a504cd5"
     },
     {
       "name": "react-router-apps",
@@ -255,7 +255,7 @@
         "official"
       ],
       "source": "plugins/react-router-apps",
-      "version": "1.0.0-cd9997c788724"
+      "version": "1.0.0-cf53d31e71a83"
     },
     {
       "name": "svelte-apps",
@@ -267,7 +267,7 @@
         "official"
       ],
       "source": "plugins/svelte-apps",
-      "version": "1.0.0-c44f1e76295d7"
+      "version": "1.0.0-c7bd5c7b6e582"
     },
     {
       "name": "react-native-apps",
@@ -280,7 +280,7 @@
         "official"
       ],
       "source": "plugins/react-native-apps",
-      "version": "1.0.0-cc2bfcc1c24ec"
+      "version": "1.0.0-c92063f7cd740"
     },
     {
       "name": "frontend-design",
@@ -294,7 +294,7 @@
         "official"
       ],
       "source": "plugins/frontend-design",
-      "version": "1.0.0-c0024f86e18ac"
+      "version": "1.0.0-c04fee561880c"
     },
     {
       "name": "web-ui-testing",
@@ -307,7 +307,7 @@
         "official"
       ],
       "source": "plugins/web-ui-testing",
-      "version": "1.0.0-c60e66dd5ba03"
+      "version": "1.0.0-c5e0e513488b1"
     },
     {
       "name": "spring-boot-java",
@@ -322,7 +322,7 @@
         "junit"
       ],
       "source": "plugins/spring-boot-java",
-      "version": "1.0.0-c3d0daed12036"
+      "version": "1.0.0-cfd01c609e69f"
     },
     {
       "name": "java-jvm-toolkit",
@@ -337,7 +337,7 @@
         "diagnostics"
       ],
       "source": "plugins/java-jvm-toolkit",
-      "version": "1.0.0-c74d8bf61a9ec"
+      "version": "1.0.0-cc247c028c50d"
     },
     {
       "name": "quarkus",
@@ -352,7 +352,7 @@
         "migration"
       ],
       "source": "plugins/quarkus",
-      "version": "1.0.0-c91a58ab18088"
+      "version": "1.0.0-c9c5e5a46f9aa"
     },
     {
       "name": "android-kotlin",
@@ -367,7 +367,7 @@
         "official"
       ],
       "source": "plugins/android-kotlin",
-      "version": "1.0.0-c6416e4a2f8bb"
+      "version": "1.0.0-c55b702edbc8d"
     },
     {
       "name": "go-modern",
@@ -382,7 +382,7 @@
         "golangci-lint"
       ],
       "source": "plugins/go-modern",
-      "version": "1.0.0-cbed3034fc083"
+      "version": "1.0.0-c9f340051382f"
     },
     {
       "name": "rust-idiomatic",
@@ -396,7 +396,7 @@
         "performance"
       ],
       "source": "plugins/rust-idiomatic",
-      "version": "1.0.0-c7dafac5d69d2"
+      "version": "1.0.0-c129258dec250"
     },
     {
       "name": "node-typescript-backend",
@@ -410,7 +410,7 @@
         "eslint"
       ],
       "source": "plugins/node-typescript-backend",
-      "version": "1.0.0-c21eb0b03c177"
+      "version": "1.0.0-cc8c9157d05e6"
     },
     {
       "name": "vue",
@@ -424,7 +424,7 @@
         "vitest"
       ],
       "source": "plugins/vue",
-      "version": "1.0.0-cfa1ce6ed5691"
+      "version": "1.0.0-c432b58127119"
     },
     {
       "name": "nuxt",
@@ -438,7 +438,7 @@
         "ssr"
       ],
       "source": "plugins/nuxt",
-      "version": "1.0.0-cc74ce5cd1088"
+      "version": "1.0.0-c0f32764919b4"
     },
     {
       "name": "deno",
@@ -452,7 +452,7 @@
         "official"
       ],
       "source": "plugins/deno",
-      "version": "1.0.0-c43381330fbd6"
+      "version": "1.0.0-c1deaa63d1e42"
     },
     {
       "name": "python-fastapi",
@@ -468,7 +468,7 @@
         "official"
       ],
       "source": "plugins/python-fastapi",
-      "version": "1.0.0-cc38fcbfffba7"
+      "version": "1.0.0-c335c7ff6008e"
     },
     {
       "name": "python-notebooks",
@@ -482,7 +482,7 @@
         "data"
       ],
       "source": "plugins/python-notebooks",
-      "version": "1.0.0-c535c59ee4b48"
+      "version": "1.0.0-c9db129aaad30"
     },
     {
       "name": "flutter-dart",
@@ -496,7 +496,7 @@
         "official"
       ],
       "source": "plugins/flutter-dart",
-      "version": "1.0.0-ce36c5d351cc8"
+      "version": "1.0.0-c5caf3a98884b"
     },
     {
       "name": "swift-ios",
@@ -511,7 +511,7 @@
         "xcode"
       ],
       "source": "plugins/swift-ios",
-      "version": "1.0.0-cd702d267da89"
+      "version": "1.0.0-c5f119d2a4525"
     },
     {
       "name": "postgres-best-practices",
@@ -526,7 +526,7 @@
         "pgvector"
       ],
       "source": "plugins/postgres-best-practices",
-      "version": "1.0.0-cc805dd2ab27e"
+      "version": "1.0.0-c742247222681"
     },
     {
       "name": "timescaledb",
@@ -540,7 +540,7 @@
         "analytics"
       ],
       "source": "plugins/timescaledb",
-      "version": "1.0.0-ce1f113555065"
+      "version": "1.0.0-cf9ab77e5f9ac"
     },
     {
       "name": "supabase",
@@ -555,7 +555,7 @@
         "official"
       ],
       "source": "plugins/supabase",
-      "version": "1.0.0-c642a14c14a86"
+      "version": "1.0.0-c507e81b0cfa6"
     },
     {
       "name": "mongodb",
@@ -570,7 +570,7 @@
         "official"
       ],
       "source": "plugins/mongodb",
-      "version": "1.0.0-c81d1b632f165"
+      "version": "1.0.0-c9b776584f302"
     },
     {
       "name": "redis",
@@ -584,7 +584,7 @@
         "official"
       ],
       "source": "plugins/redis",
-      "version": "1.0.0-ccbccb1ac6079"
+      "version": "1.0.0-cf02810300cbe"
     },
     {
       "name": "mysql-planetscale",
@@ -598,7 +598,7 @@
         "indexing"
       ],
       "source": "plugins/mysql-planetscale",
-      "version": "1.0.0-c0913ded8b80c"
+      "version": "1.0.0-c5facea5104f0"
     },
     {
       "name": "prisma-orm",
@@ -612,7 +612,7 @@
         "official"
       ],
       "source": "plugins/prisma-orm",
-      "version": "1.0.0-ca48a1d6c5eed"
+      "version": "1.0.0-ccbfc91e8151a"
     },
     {
       "name": "clickhouse",
@@ -626,7 +626,7 @@
         "official"
       ],
       "source": "plugins/clickhouse",
-      "version": "1.0.0-c41ce74e54658"
+      "version": "1.0.0-ca7d2b59226e2"
     },
     {
       "name": "elasticsearch",
@@ -640,7 +640,7 @@
         "official"
       ],
       "source": "plugins/elasticsearch",
-      "version": "1.0.0-c42bba4938795"
+      "version": "1.0.0-ce1d7b6558bc8"
     },
     {
       "name": "dbt-analytics-engineering",
@@ -655,7 +655,7 @@
         "official"
       ],
       "source": "plugins/dbt-analytics-engineering",
-      "version": "1.0.0-c9b995c20b95d"
+      "version": "1.0.0-c7f8e63580e20"
     },
     {
       "name": "terraform-iac",
@@ -670,7 +670,7 @@
         "official"
       ],
       "source": "plugins/terraform-iac",
-      "version": "1.0.0-cfff3438272d4"
+      "version": "1.0.0-c7f4c7ae038b3"
     },
     {
       "name": "pulumi-iac",
@@ -685,7 +685,7 @@
         "official"
       ],
       "source": "plugins/pulumi-iac",
-      "version": "1.0.0-c4453241e865f"
+      "version": "1.0.0-c404eb0d01a15"
     },
     {
       "name": "docker-containers",
@@ -700,7 +700,7 @@
         "official"
       ],
       "source": "plugins/docker-containers",
-      "version": "1.0.0-c9f56403526ec"
+      "version": "1.0.0-c4bb345e72ab4"
     },
     {
       "name": "github-ci-and-code-review",
@@ -715,7 +715,7 @@
         "git"
       ],
       "source": "plugins/github-ci-and-code-review",
-      "version": "1.0.0-c761208807f4e"
+      "version": "1.0.0-c0a8276ed50ab"
     },
     {
       "name": "appsec-review",
@@ -730,7 +730,7 @@
         "supply-chain"
       ],
       "source": "plugins/appsec-review",
-      "version": "1.0.0-ca8b3b449d628"
+      "version": "1.0.0-cafc437ab2d9e"
     },
     {
       "name": "sentry-error-monitoring",
@@ -745,7 +745,7 @@
         "official"
       ],
       "source": "plugins/sentry-error-monitoring",
-      "version": "1.0.0-c24d300088cf7"
+      "version": "1.0.0-c8a245cc88e40"
     },
     {
       "name": "grafana-observability",
@@ -760,7 +760,7 @@
         "incident-response"
       ],
       "source": "plugins/grafana-observability",
-      "version": "1.0.0-c25dce06f8be8"
+      "version": "1.0.0-c42af21223150"
     },
     {
       "name": "k6-load-testing",
@@ -775,7 +775,7 @@
         "official"
       ],
       "source": "plugins/k6-load-testing",
-      "version": "1.0.0-cb85b14a13c43"
+      "version": "1.0.0-c092cb255244f"
     },
     {
       "name": "aws-serverless",
@@ -790,7 +790,7 @@
         "official"
       ],
       "source": "plugins/aws-serverless",
-      "version": "1.0.0-c10dee2c7979e"
+      "version": "1.0.0-ca4be93d58c81"
     },
     {
       "name": "google-cloud-gke",
@@ -805,7 +805,7 @@
         "official"
       ],
       "source": "plugins/google-cloud-gke",
-      "version": "1.0.0-cc6ff7ceeb655"
+      "version": "1.0.0-cd85ed633c955"
     },
     {
       "name": "cloudflare-workers",
@@ -820,7 +820,7 @@
         "official"
       ],
       "source": "plugins/cloudflare-workers",
-      "version": "1.0.0-c391fa8d7abeb"
+      "version": "1.0.0-ca809123baba1"
     },
     {
       "name": "ddd-clean-architecture-dotnet",
@@ -836,7 +836,7 @@
         "cqrs"
       ],
       "source": "plugins/ddd-clean-architecture-dotnet",
-      "version": "1.0.0-c71795e0666a7"
+      "version": "1.0.0-c8c7f72a69be9"
     },
     {
       "name": "software-architecture-patterns",
@@ -852,7 +852,7 @@
         "adr"
       ],
       "source": "plugins/software-architecture-patterns",
-      "version": "1.0.0-ccb69befa4821"
+      "version": "1.0.0-cf1c252eaa20e"
     },
     {
       "name": "event-driven-architecture",
@@ -866,7 +866,539 @@
         "distributed-systems"
       ],
       "source": "plugins/event-driven-architecture",
-      "version": "1.0.0-cad50c8a96cd4"
+      "version": "1.0.0-c42aebd9ee48a"
+    },
+    {
+      "name": "build-with-claude",
+      "description": "Anthropic\u0027s skills for building on Claude: the Claude API and SDKs in eight languages, MCP server design, and writing and evaluating your own skills.",
+      "category": "AI",
+      "keywords": [
+        "anthropic-sdk",
+        "claude-api",
+        "mcp",
+        "agents",
+        "skills"
+      ],
+      "source": "plugins/build-with-claude",
+      "version": "1.0.0-c98df1b573fa5"
+    },
+    {
+      "name": "openai-api",
+      "description": "OpenAI\u0027s skills for image generation, speech, transcription and ChatGPT apps built with the Apps SDK, plus the OpenAI docs server.",
+      "category": "AI",
+      "keywords": [
+        "openai",
+        "chatgpt-apps",
+        "image-generation",
+        "speech",
+        "transcription"
+      ],
+      "source": "plugins/openai-api",
+      "version": "1.0.0-cc9792d2f8382"
+    },
+    {
+      "name": "langchain-langgraph",
+      "description": "LangChain\u0027s own skills for building Deep Agents and LangGraph agents, tracing and monitoring them in LangSmith, and writing evals.",
+      "category": "AI",
+      "keywords": [
+        "langchain",
+        "langgraph",
+        "deep-agents",
+        "langsmith",
+        "evals"
+      ],
+      "source": "plugins/langchain-langgraph",
+      "version": "1.0.0-c35742fac3b17"
+    },
+    {
+      "name": "gemini-api",
+      "description": "Google\u0027s skills for the Gemini API: SDK code for text, multimodal input, tools and structured output, the real-time Live API and video generation.",
+      "category": "AI",
+      "keywords": [
+        "gemini",
+        "google-genai",
+        "live-api",
+        "multimodal",
+        "video-generation"
+      ],
+      "source": "plugins/gemini-api",
+      "version": "1.0.0-c12196d3d0e69"
+    },
+    {
+      "name": "google-adk-agents",
+      "description": "Google\u0027s agents-cli skills for the Agent Development Kit: scaffold a project, write agents and tools, run evals, add tracing and deploy with approval.",
+      "category": "AI",
+      "keywords": [
+        "google-adk",
+        "agents",
+        "gemini",
+        "evals",
+        "google-cloud"
+      ],
+      "source": "plugins/google-adk-agents",
+      "version": "1.0.0-c2925cc743b96"
+    },
+    {
+      "name": "huggingface",
+      "description": "Hugging Face\u0027s skills for the Hub: Gradio apps and Spaces, local GGUF models, papers, Transformers.js and TRL training code.",
+      "category": "AI",
+      "keywords": [
+        "huggingface",
+        "transformers",
+        "datasets",
+        "gradio",
+        "gguf"
+      ],
+      "source": "plugins/huggingface",
+      "version": "1.0.0-ce880bb272ffd"
+    },
+    {
+      "name": "pydantic-ai-logfire",
+      "description": "Pydantic\u0027s skills for type-safe Python agents with Pydantic AI, and for tracing, evaluating and querying them with Logfire.",
+      "category": "AI",
+      "keywords": [
+        "pydantic-ai",
+        "python",
+        "agents",
+        "logfire",
+        "observability"
+      ],
+      "source": "plugins/pydantic-ai-logfire",
+      "version": "1.0.0-ca6b0155378dc"
+    },
+    {
+      "name": "typescript-ai-agents",
+      "description": "TypeScript AI apps with the Vercel AI SDK (text, streaming, tools, agents, the v6 to v7 upgrade) and Mastra agents, workflows and memory.",
+      "category": "AI",
+      "keywords": [
+        "ai-sdk",
+        "vercel",
+        "mastra",
+        "typescript",
+        "agents"
+      ],
+      "source": "plugins/typescript-ai-agents",
+      "version": "1.0.0-c1825bcdea07e"
+    },
+    {
+      "name": "qdrant",
+      "description": "Qdrant\u0027s skills for vector search in production: client SDKs, search quality, sizing, scaling, multitenancy, monitoring and upgrades.",
+      "category": "Database",
+      "keywords": [
+        "qdrant",
+        "vector-search",
+        "rag",
+        "embeddings",
+        "multitenancy"
+      ],
+      "source": "plugins/qdrant",
+      "version": "1.0.0-c7c0cc96cdfac"
+    },
+    {
+      "name": "crewai",
+      "description": "CrewAI\u0027s skills for multi-agent Python apps: design agents and tasks, build flows, connect tools and MCP servers, and test a crew offline.",
+      "category": "AI",
+      "keywords": [
+        "crewai",
+        "python",
+        "multi-agent",
+        "flows",
+        "agents"
+      ],
+      "source": "plugins/crewai",
+      "version": "1.0.0-c7cfdeb2512f7"
+    },
+    {
+      "name": "stripe-payments",
+      "description": "Stripe\u0027s skills for payment integrations: Checkout or PaymentIntents, webhooks, Billing, Connect platforms and verification, and the Stripe docs.",
+      "category": "Backend",
+      "keywords": [
+        "stripe",
+        "payments",
+        "billing",
+        "subscriptions",
+        "connect"
+      ],
+      "source": "plugins/stripe-payments",
+      "version": "1.0.0-c7e90294a6100"
+    },
+    {
+      "name": "firebase",
+      "description": "Firebase\u0027s skills for Auth, Firestore data and indexes, security rules you can audit, App Hosting, Hosting and Data Connect.",
+      "category": "Cloud",
+      "keywords": [
+        "firebase",
+        "firestore",
+        "auth",
+        "security-rules",
+        "app-hosting"
+      ],
+      "source": "plugins/firebase",
+      "version": "1.0.0-c4d1176dbfc93"
+    },
+    {
+      "name": "posthog-analytics",
+      "description": "PostHog\u0027s skills for adding analytics to Next.js, React and Python apps, feature flags, error tracking, LLM analytics and HogQL queries.",
+      "category": "Operations",
+      "keywords": [
+        "posthog",
+        "analytics",
+        "feature-flags",
+        "error-tracking",
+        "llm-analytics"
+      ],
+      "source": "plugins/posthog-analytics",
+      "version": "1.0.0-c7816f93d6961"
+    },
+    {
+      "name": "datadog-observability",
+      "description": "Datadog Labs\u0027 experimental skills for log search, monitors as code, browser RUM, the Continuous Profiler, docs lookup and the pup CLI.",
+      "category": "Operations",
+      "keywords": [
+        "datadog",
+        "logs",
+        "monitors",
+        "rum",
+        "profiling"
+      ],
+      "source": "plugins/datadog-observability",
+      "version": "1.0.0-ce3f0acef2951"
+    },
+    {
+      "name": "twilio-messaging",
+      "description": "Twilio\u0027s skills for SMS, WhatsApp and RCS, inbound webhooks, Verify OTP, TwiML voice, request signing, debugging and SendGrid email.",
+      "category": "Backend",
+      "keywords": [
+        "twilio",
+        "sms",
+        "whatsapp",
+        "verify",
+        "sendgrid"
+      ],
+      "source": "plugins/twilio-messaging",
+      "version": "1.0.0-cfab4af72af85"
+    },
+    {
+      "name": "resend-email",
+      "description": "Resend\u0027s skills for transactional email: the Resend API and webhooks, React Email templates, and SPF, DKIM, DMARC and deliverability.",
+      "category": "Backend",
+      "keywords": [
+        "resend",
+        "email",
+        "react-email",
+        "deliverability",
+        "webhooks"
+      ],
+      "source": "plugins/resend-email",
+      "version": "1.0.0-c78470e60ada3"
+    },
+    {
+      "name": "netlify",
+      "description": "Netlify\u0027s skills for functions and edge functions, netlify.toml, framework adapters, Blobs, CDN caching, identity and forms.",
+      "category": "Cloud",
+      "keywords": [
+        "netlify",
+        "serverless",
+        "edge-functions",
+        "deploy",
+        "cdn"
+      ],
+      "source": "plugins/netlify",
+      "version": "1.0.0-cda800a37b214"
+    },
+    {
+      "name": "render-cloud",
+      "description": "Render\u0027s skills for render.yaml Blueprints, web services, workers and cron jobs, Postgres and Key Value, env vars and monitoring.",
+      "category": "Cloud",
+      "keywords": [
+        "render",
+        "paas",
+        "blueprints",
+        "postgres",
+        "cron-jobs"
+      ],
+      "source": "plugins/render-cloud",
+      "version": "1.0.0-cf1e90502ee83"
+    },
+    {
+      "name": "sanity-cms",
+      "description": "Sanity\u0027s skills for content modelling, GROQ and Studio best practices, Portable Text rendering and conversion, migrations and Studio upgrades.",
+      "category": "Frontend",
+      "keywords": [
+        "sanity",
+        "cms",
+        "groq",
+        "portable-text",
+        "headless"
+      ],
+      "source": "plugins/sanity-cms",
+      "version": "1.0.0-c2a7cd428d5d3"
+    },
+    {
+      "name": "algolia-search",
+      "description": "Algolia\u0027s skills for search: record and index design, relevance settings, InstantSearch UI and click and conversion events.",
+      "category": "Backend",
+      "keywords": [
+        "algolia",
+        "search",
+        "instantsearch",
+        "indexing",
+        "relevance"
+      ],
+      "source": "plugins/algolia-search",
+      "version": "1.0.0-ccfe1de8834ee"
+    },
+    {
+      "name": "opentelemetry-instrumentation",
+      "description": "Instrument apps with OpenTelemetry in .NET, Node.js, Python, Java and Go, configure the Collector, write OTTL and follow semantic conventions.",
+      "category": "Operations",
+      "keywords": [
+        "opentelemetry",
+        "otel",
+        "collector",
+        "tracing",
+        "semantic-conventions"
+      ],
+      "source": "plugins/opentelemetry-instrumentation",
+      "version": "1.0.0-ca7a0f5d30b75"
+    },
+    {
+      "name": "kafka-confluent",
+      "description": "Confluent\u0027s skills for Kafka clients in Java and Python, Kafka Streams, Schema Registry, Flink SQL on Confluent Cloud and tuning advice.",
+      "category": "Data",
+      "keywords": [
+        "kafka",
+        "confluent",
+        "flink",
+        "schema-registry",
+        "kafka-streams"
+      ],
+      "source": "plugins/kafka-confluent",
+      "version": "1.0.0-ccc0073520408"
+    },
+    {
+      "name": "apache-airflow",
+      "description": "Astronomer\u0027s skills for Airflow: write, test and debug DAGs, migrate from Airflow 2 to 3 and deploy. The af CLI\u0027s telemetry is off with AF_TELEMETRY_DISABLED=1.",
+      "category": "Data",
+      "keywords": [
+        "airflow",
+        "dags",
+        "orchestration",
+        "astronomer",
+        "data-pipelines"
+      ],
+      "source": "plugins/apache-airflow",
+      "version": "1.0.0-c8d962efed6e7"
+    },
+    {
+      "name": "duckdb",
+      "description": "DuckDB\u0027s skills for SQL over local and S3 files: query, preview and convert CSV, Parquet, JSON and Excel, attach databases, spatial queries and docs search.",
+      "category": "Database",
+      "keywords": [
+        "duckdb",
+        "sql",
+        "parquet",
+        "csv",
+        "analytics"
+      ],
+      "source": "plugins/duckdb",
+      "version": "1.0.0-ca334c82ad564"
+    },
+    {
+      "name": "kubernetes-gitops",
+      "description": "Safe Kubernetes manifests, Flux GitOps repositories you can audit, read-only cluster debugging with the Flux MCP server, and Helmfile releases.",
+      "category": "DevOps",
+      "keywords": [
+        "kubernetes",
+        "flux",
+        "gitops",
+        "helm",
+        "helmfile"
+      ],
+      "source": "plugins/kubernetes-gitops",
+      "version": "1.0.0-c94f266323bd0"
+    },
+    {
+      "name": "azure-operations",
+      "description": "Microsoft\u0027s skills for running Azure: diagnose production issues, audit compliance and reliability, check quotas, analyse and cut cost, and troubleshoot AKS.",
+      "category": "Cloud",
+      "keywords": [
+        "azure",
+        "aks",
+        "cost",
+        "compliance",
+        "reliability"
+      ],
+      "source": "plugins/azure-operations",
+      "version": "1.0.0-cf1df2ec8e448"
+    },
+    {
+      "name": "threat-modeling",
+      "description": "Threat models grounded in your repository, a SECURITY_MODEL.md, ownership and bus factor of sensitive code, and secrets leaking through serialization.",
+      "category": "Security",
+      "keywords": [
+        "threat-modeling",
+        "security",
+        "trust-boundaries",
+        "secrets",
+        "security-model"
+      ],
+      "source": "plugins/threat-modeling",
+      "version": "1.0.0-c61a32f8285e7"
+    },
+    {
+      "name": "web-quality",
+      "description": "Audit and fix a website for WCAG 2.2 accessibility, Core Web Vitals (LCP, INP, CLS), loading performance and web best practices.",
+      "category": "Frontend",
+      "keywords": [
+        "accessibility",
+        "wcag",
+        "core-web-vitals",
+        "performance",
+        "lighthouse"
+      ],
+      "source": "plugins/web-quality",
+      "version": "1.0.0-ca5e95b1684e8"
+    },
+    {
+      "name": "bigquery",
+      "description": "Google Cloud\u0027s skills for BigQuery: query optimization and troubleshooting, observability, BigQuery ML and AI, BigFrames, Dataform and data loss prevention.",
+      "category": "Data",
+      "keywords": [
+        "bigquery",
+        "sql",
+        "dataform",
+        "bigframes",
+        "gcp"
+      ],
+      "source": "plugins/bigquery",
+      "version": "1.0.0-c4cddc247d762"
+    },
+    {
+      "name": "laravel",
+      "description": "Spatie\u0027s skills for Laravel: roles and permissions, filtered API endpoints with Query Builder, Media Library, Spatie coding standards and app security.",
+      "category": "Backend",
+      "keywords": [
+        "php",
+        "laravel",
+        "spatie",
+        "permissions",
+        "media-library"
+      ],
+      "source": "plugins/laravel",
+      "version": "1.0.0-ca308b5573f31"
+    },
+    {
+      "name": "tanstack",
+      "description": "TanStack\u0027s own skills: type-safe routing, data loading and search params, TanStack Start server functions and middleware, Table v9 and TanStack DB.",
+      "category": "Frontend",
+      "keywords": [
+        "tanstack",
+        "router",
+        "start",
+        "table",
+        "typescript"
+      ],
+      "source": "plugins/tanstack",
+      "version": "1.0.0-c9dda8fb47ae7"
+    },
+    {
+      "name": "solidjs",
+      "description": "Solid\u0027s skills for Solid 2 reactivity diagnostics, server components and agent checks, plus Solid Router and SolidStart from TanStack.",
+      "category": "Frontend",
+      "keywords": [
+        "solid",
+        "signals",
+        "ssr",
+        "server-components",
+        "typescript"
+      ],
+      "source": "plugins/solidjs",
+      "version": "1.0.0-c085b9ad9be10"
+    },
+    {
+      "name": "elixir-phoenix",
+      "description": "Idiomatic Elixir, OTP supervision, Ecto, Phoenix contexts and LiveView, Oban jobs, ExUnit testing and Phoenix security hardening.",
+      "category": "Backend",
+      "keywords": [
+        "elixir",
+        "phoenix",
+        "liveview",
+        "ecto",
+        "otp"
+      ],
+      "source": "plugins/elixir-phoenix",
+      "version": "1.0.0-c0b79c5776326"
+    },
+    {
+      "name": "ruby-on-rails",
+      "description": "Rails patterns from thoughtbot and others: N\u002B1 and presenters, testing, Hotwire, zero-downtime migrations, background jobs, authorization and security checks.",
+      "category": "Backend",
+      "keywords": [
+        "ruby",
+        "rails",
+        "hotwire",
+        "activerecord",
+        "background-jobs"
+      ],
+      "source": "plugins/ruby-on-rails",
+      "version": "1.0.0-c190be41f9095"
+    },
+    {
+      "name": "django",
+      "description": "Will Vincent\u0027s Django 6 skill: models and the ORM, views, forms, Django REST Framework, async, deployment and security settings.",
+      "category": "Backend",
+      "keywords": [
+        "python",
+        "django",
+        "drf",
+        "orm",
+        "security"
+      ],
+      "source": "plugins/django",
+      "version": "1.0.0-cd42d74c33fe9"
+    },
+    {
+      "name": "astro",
+      "description": "Astro sites with accessible components, content collections, integrations, upgrades and the official Astro docs server.",
+      "category": "Frontend",
+      "keywords": [
+        "astro",
+        "content-collections",
+        "islands",
+        "ssg",
+        "accessibility"
+      ],
+      "source": "plugins/astro",
+      "version": "1.0.0-c96838c1d7af8"
+    },
+    {
+      "name": "godot",
+      "description": "Godot 4 game development: GDScript patterns, scene organization, state machines, save and load, debugging, testing, optimization and code review.",
+      "category": "Language",
+      "keywords": [
+        "godot",
+        "gdscript",
+        "gamedev",
+        "game-architecture",
+        "testing"
+      ],
+      "source": "plugins/godot",
+      "version": "1.0.0-cad96946385e4"
+    },
+    {
+      "name": "shopify-hydrogen",
+      "description": "Shopify\u0027s skills for Hydrogen storefronts: routing, the Storefront API client, cart, variants, markets, customer accounts, search and Oxygen deploys.",
+      "category": "Frontend",
+      "keywords": [
+        "shopify",
+        "hydrogen",
+        "storefront",
+        "oxygen",
+        "e-commerce"
+      ],
+      "source": "plugins/shopify-hydrogen",
+      "version": "1.0.0-c2bec79ae13fe"
     }
   ]
 }

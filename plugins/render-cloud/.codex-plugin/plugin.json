@@ -1,0 +1,24 @@
+{
+  "name": "render-cloud",
+  "version": "1.0.0-cf1e90502ee83",
+  "description": "Render\u0027s skills for render.yaml Blueprints, web services, workers and cron jobs, Postgres and Key Value, env vars and monitoring.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "render",
+    "paas",
+    "blueprints",
+    "postgres",
+    "cron-jobs"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Render cloud hosting",
+    "shortDescription": "Render\u0027s skills for render.yaml Blueprints, web services, workers and cron jo...",
+    "longDescription": "Render\u0027s skills for render.yaml Blueprints, web services, workers and cron jobs, Postgres and Key Value, env vars and monitoring.",
+    "developerName": "PlaybookRun",
+    "category": "Cloud"
+  }
+}

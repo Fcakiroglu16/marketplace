@@ -1,0 +1,24 @@
+{
+  "name": "astro",
+  "version": "1.0.0-c96838c1d7af8",
+  "description": "Astro sites with accessible components, content collections, integrations, upgrades and the official Astro docs server.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "astro",
+    "content-collections",
+    "islands",
+    "ssg",
+    "accessibility"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Astro",
+    "shortDescription": "Astro sites with accessible components, content collections, integrations, up...",
+    "longDescription": "Astro sites with accessible components, content collections, integrations, upgrades and the official Astro docs server.",
+    "developerName": "PlaybookRun",
+    "category": "Frontend"
+  }
+}

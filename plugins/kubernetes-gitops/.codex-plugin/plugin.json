@@ -1,0 +1,24 @@
+{
+  "name": "kubernetes-gitops",
+  "version": "1.0.0-c94f266323bd0",
+  "description": "Safe Kubernetes manifests, Flux GitOps repositories you can audit, read-only cluster debugging with the Flux MCP server, and Helmfile releases.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "keywords": [
+    "kubernetes",
+    "flux",
+    "gitops",
+    "helm",
+    "helmfile"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kubernetes and GitOps",
+    "shortDescription": "Safe Kubernetes manifests, Flux GitOps repositories you can audit, read-only ...",
+    "longDescription": "Safe Kubernetes manifests, Flux GitOps repositories you can audit, read-only cluster debugging with the Flux MCP server, and Helmfile releases.",
+    "developerName": "PlaybookRun",
+    "category": "DevOps"
+  }
+}

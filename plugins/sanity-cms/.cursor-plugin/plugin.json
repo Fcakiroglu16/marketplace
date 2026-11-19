@@ -1,0 +1,18 @@
+{
+  "name": "sanity-cms",
+  "displayName": "Sanity CMS",
+  "version": "1.0.0-c2a7cd428d5d3",
+  "description": "Sanity\u0027s skills for content modelling, GROQ and Studio best practices, Portable Text rendering and conversion, migrations and Studio upgrades.",
+  "author": {
+    "name": "PlaybookRun"
+  },
+  "homepage": "https://playbookrun.com/p/sanity-cms",
+  "keywords": [
+    "sanity",
+    "cms",
+    "groq",
+    "portable-text",
+    "headless"
+  ],
+  "category": "frontend"
+}

@@ -26,8 +26,4 @@ Install this once and ask your agent things like "is there a playbook for Postgr
 
 It installs nothing on its own: it shows the commands first and runs them only when you ask.
 
-## Skills
-
-- `find-playbooks`: searches the catalog through `https://playbookrun.com/api/public/search` (no account, no key) and explains the results.
-
 Written and maintained by PlaybookRun.

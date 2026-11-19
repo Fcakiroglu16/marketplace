@@ -1,7 +1,7 @@
 {
   "name": "deno",
   "displayName": "Deno",
-  "version": "1.0.0-c43381330fbd6",
+  "version": "1.0.0-c1deaa63d1e42",
   "description": "The Deno team\u0027s skills: project config, npm and JSR dependencies, permissions, Fresh 2 frontends and moving Node or Bun projects to Deno.",
   "author": {
     "name": "PlaybookRun"
