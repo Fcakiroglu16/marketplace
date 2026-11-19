@@ -725,10 +725,10 @@
       "category": "Architecture"
     },
     {
-      "name": "build-with-claude",
+      "name": "ai-apps-mcp-skills",
       "source": {
         "source": "local",
-        "path": "./plugins/build-with-claude"
+        "path": "./plugins/ai-apps-mcp-skills"
       },
       "policy": {
         "installation": "AVAILABLE",
